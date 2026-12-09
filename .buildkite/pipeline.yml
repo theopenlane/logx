@@ -8,7 +8,7 @@ steps:
       - label: ":golangci-lint: lint :lint-roller:"
         key: "lint"
         plugins:
-          - docker#v5.14.0:
+          - docker#v5.15.0:
               image: "ghcr.io/theopenlane/build-image:latest"
               always-pull: true
               cancel_on_build_failing: true
@@ -18,7 +18,7 @@ steps:
       - label: ":golang: go test"
         key: "go_test"
         plugins:
-          - docker#v5.14.0:
+          - docker#v5.15.0:
               image: "ghcr.io/theopenlane/build-image:latest"
               always-pull: true
               command: ["task", "go:test"]
