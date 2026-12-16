@@ -1,6 +1,6 @@
 module github.com/theopenlane/logx
 
-go 1.27.2
+go 1.27.3
 
 require (
 	github.com/fatih/color v1.19.0
@@ -10,7 +10,7 @@ require (
 	github.com/samber/lo v1.53.0
 	github.com/stretchr/testify v1.12.1
 	github.com/theopenlane/echox v0.3.0
-	github.com/theopenlane/utils v0.7.4
+	github.com/theopenlane/utils v0.7.6
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasttemplate v1.2.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 )
