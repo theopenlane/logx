@@ -1,6 +1,8 @@
 package logx
 
 import (
+	"context"
+	"errors"
 	"fmt"
 	"io"
 
@@ -81,6 +83,11 @@ func (l *Logger) Warnj(j log.JSON) {
 
 // Error implements echo.Logger interface
 func (l *Logger) Error(err error) {
+	if errors.Is(err, context.Canceled) {
+		l.log.Info().Err(err).Send()
+		return
+	}
+
 	l.log.Error().Err(err).Send()
 }
 
